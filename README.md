@@ -27,4 +27,11 @@ All contracts compile with `solc 0.8.18` without errors or warnings.
 
 ## Testnet deployment
 
-_Contract address: to be added after deployment._
+The final contract is deployed and verified (exact match) on **Ethereum Sepolia** (chain id 11155111).
+
+| | |
+|---|---|
+| Contract address | [`0x094141f19C86a719b9B4feBd006363c2b04a9911`](https://sepolia.etherscan.io/address/0x094141f19C86a719b9B4feBd006363c2b04a9911) |
+| Deployer wallet | [`0x5903d3D989fEAED3dF964d081c5355b0394c3d7f`](https://sepolia.etherscan.io/address/0x5903d3D989fEAED3dF964d081c5355b0394c3d7f) |
+| Deployment tx | [`0x82f0efd2…44e76`](https://sepolia.etherscan.io/tx/0x82f0efd2b6c39add12fdc596092ae923a26c6c009c61c6e22168f98115744e76) |
+| Blockscout | [verified source](https://eth-sepolia.blockscout.com/address/0x094141f19C86a719b9B4feBd006363c2b04a9911?tab=contract) |
